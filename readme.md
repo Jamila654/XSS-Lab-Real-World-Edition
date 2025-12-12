@@ -1,6 +1,6 @@
 Reflected XSS Lab – Real World Edition
 
-Live URL: https://your-vercel-url.vercel.app (replace with your actual link)
+Live URL: https://xss-lab-real-world-edition.vercel.app/
 Challenge Info
 
 Difficulty: Easy (true beginner)
