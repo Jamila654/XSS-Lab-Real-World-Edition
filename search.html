@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search - XSS Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Search Anything</h1>
+
+      <form action="search.html">
+        <input
+          type="text"
+          name="q"
+          placeholder="Type your payload here..."
+          size="70"
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <div id="result"></div>
+
+      <script>
+        const q = new URLSearchParams(location.search).get("q");
+        if (q) {
+          const div = document.createElement("div");
+          div.innerHTML = q;
+          document.getElementById("result").innerHTML =
+            "<h2>Results for: <mark>" +
+            q.replace(/</g, "&lt;").replace(/>/g, "&gt;") +
+            "</mark></h2><p>No results found.</p>";
+          document.getElementById("result").appendChild(div);
+        }
+      </script>
+
+      <br /><a href="index.html">← Home</a>
+    </div>
+  </body>
+</html>

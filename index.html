@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XSS CTF - Beginner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Assets are stored in /assets/ – boring stuff like images and the occasional flag file -->
+        <h1>XSS Training Lab</h1>
+        <p><a href="search.html">Search Page</a> ← This one has a reflected XSS bug!</p>
+        <p><del>Admin Panel</del> → You are not supposed to know the real URL ;)</p>
+
+        <h2>Goal</h2>
+        <p>Find a way to read the secret flag file using XSS.</p>
+    </div>
+</body>
+</html>

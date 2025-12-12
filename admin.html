@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Admin Panel</h1>
+        <p>Only admins can see this page.</p>
+        <div class="flag">
+            STRIX{refl3ct3d_x55_1s_fun}
+        </div>
+        <p>Your cookie: <span id="cookie"></span></p>
+
+        <script>
+            document.getElementById('cookie').textContent = document.cookie;
+        </script>
+
+        <p><a href="index.html">← Back</a></p>
+    </div>
+</body>
+</html>
